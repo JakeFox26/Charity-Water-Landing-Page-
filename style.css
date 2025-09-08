@@ -1,0 +1,173 @@
+/* ----------------------------
+   GLOBAL RESET
+   ---------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Proxima Nova', 'Helvetica Neue', Arial, sans-serif;
+  min-height: 100vh;
+  color: #333;
+}
+
+/* ----------------------------
+   NAVBAR
+   ---------------------------- */
+.navbar {
+  background-color: #fff;
+  padding: 0.5rem 1.5rem;
+  min-height: 3.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  border-bottom: 3px solid #FFC907;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  height: 80px;
+  width: auto;
+  cursor: pointer;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #003366;
+  padding: 0.3em 1em;
+  border-radius: 2em;
+  border: 2px solid #FFC907;
+  transition: color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #FFC907;
+  box-shadow: 0 0 0 4px #FFC907, 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* ----------------------------
+   HERO SECTION (split layout)
+   ---------------------------- */
+.hero {
+  display: flex;
+  flex-direction: row;
+  min-height: 100vh;
+  margin-top: 3.5rem; /* push down below navbar */
+  position: relative;
+}
+
+/* Left = photo */
+.hero-image {
+  flex: 1 1 50%;
+  background: url('https://media.canva.com/v2/download/name:clear+sky%2C+water+faucet+running+with+clean+water.+and+a+small+village+child+collecting+water+smiling+to+the+right+side.+I+need+space+on+the+left+.jpg/uri:ifs%3A%2F%2FM%2F0d08e7e4f1cf43b7ae110d3eb24cca37?csig=AAAAAAAAAAAAAAAAAAAAAGAbSCArDB-4AyVvUGeMoteN28mrW7TTktGpY60rtFgb&exp=1757309112&signer=media-rpc&token=AAIAAU0AIDBkMDhlN2U0ZjFjZjQzYjdhZTExMGQzZWIyNGNjYTM3AAAAAAGZK3awMrhSv8Mkr_DGwUbTjpekBYyX4kUnFKfqKbJLkhOR-bc') 
+              no-repeat center center/cover;
+  min-height: 100vh;
+}
+
+/* Right = grey */
+.hero-content {
+  flex: 1 1 50%;
+  background: #CBCCD1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 6rem 4vw;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Headline across both halves */
+.hero-headline {
+  position: absolute;
+  top: 5rem; /* sits below navbar */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  text-align: center;
+}
+
+.hero-headline h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #003366; /* brand blue */
+}
+
+/* Why Water box (darker for readability) */
+.hero-story {
+  max-width: 500px;
+  background: rgba(0,0,0,0.6);
+  padding: 1.5rem 2rem;
+  border-radius: 1rem;
+  margin-top: 2rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.hero-story h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #FFC907; /* yellow */
+}
+
+.hero-story p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #ffffff; /* white */
+}
+
+/* CTA Button */
+.hero-btn {
+  margin-top: 2rem;
+}
+
+.cta-btn {
+  display: inline-block;
+  font-weight: 700;
+  text-decoration: none;
+  background-color: #FFC907; /* yellow */
+  color: #003366; /* blue */
+  padding: 1rem 2rem;
+  border-radius: 1rem;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+  background-color: #e6b800;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+/* ----------------------------
+   FOOTER
+   ---------------------------- */
+footer {
+  background-color: #f5f5f5;
+  text-align: right;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  width: auto;
+  z-index: 999;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.05);
+}
